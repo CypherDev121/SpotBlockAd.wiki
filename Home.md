@@ -1,5 +1,7 @@
 # SpotBlockAd — Wiki officiel
 
+> ⚠️ **Projet en cours de développement (BETA)** — des bugs peuvent survenir. Signalez-les dans les [Issues](https://github.com/CypherDev121/SpotBlockAd/issues) : chaque retour fait avancer le projet.
+
 Bienvenue sur le wiki de **SpotBlockAd**, l'application Android open source qui met automatiquement en sourdine les publicités Spotify.
 
 ## Démarrage rapide
