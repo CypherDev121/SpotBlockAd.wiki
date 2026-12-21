@@ -42,6 +42,17 @@ L'APK ne demande **aucune permission sensible** — uniquement `INTERNET`, indis
 - Build **100% reproductible en CI publique** (GitHub Actions) : vous pouvez vérifier dans l'onglet [Actions](https://github.com/CypherDev121/SpotBlockAd/actions) que l'APK publié vient bien du code source visible
 - Les mises à jour ne s'installent que si la signature correspond
 
+## Preuve par VirusTotal
+
+Chaque APK publié est scanné par les **70+ antivirus de VirusTotal** :
+
+| Version | Détections | Rapport |
+|---------|-----------|---------|
+| v1.0.0 | **0/73 — sain** | [rapport](https://www.virustotal.com/gui/file/add4188fdd0db08fdeb753c2eff27b0ac80e7f92f5680985a641d4c23db321a3) |
+| v1.1.1 | **0/73 — sain** | [rapport](https://www.virustotal.com/gui/file/47a8e896406208beb1371fb1a0a30dc899cebae0a6c7a184ed37a33aa98e3962) |
+
+Le scan est **automatique dans la CI** à chaque release et le rapport `vt-report.txt` est joint aux fichiers de chaque version.
+
 ## Signaler une vulnérabilité
 
 Ouvrez une issue sur GitHub ou contactez CypherDev. Ne divulguez pas publiquement avant correction.
