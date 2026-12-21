@@ -1,58 +1,51 @@
 # Utilisation
 
-## Vue d'ensemble
+## Premier lancement
 
-Une fois connecté, l'écran principal affiche :
+1. Collez votre **Client ID** Spotify (voir [[Configuration Spotify]]) et touchez **Enregistrer**
+2. Touchez **Se connecter avec Spotify** — la page s'ouvre dans votre **navigateur** (pas dans l'app)
+3. Acceptez les autorisations — vous revenez automatiquement dans SpotBlockAd, connecté
 
-```
-┌──────────────────────────┐
-│ S SpotBlockAd      ● ⏻   │  ← barre supérieure + statut
-│ ┌──────────────────────┐ │
-│ │ Blocage des pubs [◉] │ │  ← interrupteur du bloqueur
-│ └──────────────────────┘ │
-│ Playlists                │
-│ ┌──────────────────────┐ │
-│ │ ▣ Ma playlist    ▶   │ │  ← vos playlists Spotify
-│ │ ▣ Autre mix      ▶   │ │
-│ └──────────────────────┘ │
-│ ┌──────────────────────┐ │
-│ │ ♪ Titre en cours  ▶  │ │  ← mini-lecteur
-│ └──────────────────────┘ │
-└──────────────────────────┘
-```
+Votre session est persistante : plus besoin de se reconnecter aux lancements suivants.
 
-## Le blocage des pubs
+## Les 4 onglets (v1.3.0)
 
-- L'interrupteur **Blocage des pubs** active/désactive la protection
-- Quand une pub Spotify commence : une **bannière rouge** apparaît et le son est **coupé automatiquement**
-- Quand la musique reprend : votre **volume exact d'avant** est restauré
-- Le compteur de pubs bloquées (total + session) est visible dans le lecteur plein écran
+### Accueil
+- **Carte « Blocage des pubs »** : interrupteur principal, compteurs en temps réel (`N pubs bloquées · N cette session`), waveform animé quand la protection est active, pastilles `Protection en temps réel` et `Filtres à jour`
+- **Chips d'action rapide** : `Statistiques`, `Filtres`, `Historique`, `Mode Éco`, `Règles` — ouvrent des fiches détaillées
+- La pastille dans la barre du haut indique `Actif` (vert) / `Inactif` / `Pub en sourdine`
 
-> ⚠️ Spotify doit être **en train de jouer** sur le même appareil (ou un appareil connecté) pour que la détection fonctionne.
+### Bloqueur
+- Statistiques détaillées : total, session, état audio
+- **Mode Éco** (bêta) : préférence pour réduire la consommation batterie
+- Historique de blocage de la session (heure de chaque pub mise en sourdine)
 
-## Les playlists
+### Playlists
+- **Barre de recherche** : tapez un titre, artiste, album ou playlist — résultats en direct par catégories
+- **Lecture directe** : touchez un résultat ou une playlist pour lancer la lecture dans Spotify
+- En cas d'erreur de chargement, le message exact s'affiche avec un bouton **Réessayer**
 
-- La liste affiche vos 50 premières playlists Spotify
-- **Touchez une playlist** (ou son bouton ▶) pour la lire sur votre appareil actif *(nécessite Premium — limitation Spotify)*
+### Réglages
+- État du compte lié, bouton **Déconnexion**
+- Interrupteur du bloqueur (synchronisé avec l'accueil)
+- Informations de version
 
-## Le lecteur
+## Le mini-lecteur flottant
 
-- **Mini-lecteur** (en bas) : titre, artiste, progression, bouton lecture/pause
-- **Touchez le mini-lecteur** pour ouvrir le lecteur plein écran :
-  - Grande pochette d'album
-  - Barre de progression avec temps écoulé / total
-  - Boutons ⏮ précédent, ▶/⏸ lecture/pause, ⏭ suivant
-  - Statistiques de blocage des pubs
-- Touchez en dehors ou la flèche ▼ pour refermer
+Visible dès qu'une musique joue, au-dessus de la barre de navigation :
+- Titre, artiste, progression
+- Boutons **suivant** et **lecture/pause**
+- Pastille **MUTE** rouge pendant une pub
+- Touchez-le pour ouvrir le lecteur plein écran (pochette, progression détaillée, contrôles complets)
 
-## Le voyant de statut
+## Pendant une publicité
 
-| Couleur | Signification |
-|---------|---------------|
-| ⚫ gris | Déconnecté |
-| 🟢 vert | Connecté, musique en cours |
-| 🔴 rouge | Publicité détectée — sourdine active |
+1. SpotBlockAd détecte la pub via l'API Spotify (toutes les 3 secondes)
+2. Le volume multimédia passe en sourdine **instantanément** — bannière rouge affichée
+3. À la fin de la pub, votre **volume exact d'avant** est restauré
+4. Le compteur s'incrémente et l'événement rejoint l'historique
 
-## Déconnexion
+## Conseils
 
-Le bouton ⏻ en haut à droite efface la session et le Client ID enregistrés localement.
+- Laissez Spotify jouer depuis l'app Spotify normale ou depuis SpotBlockAd — la protection fonctionne dans les deux cas
+- Le bouton **power** en haut à droite active/coupe la protection d'un geste
