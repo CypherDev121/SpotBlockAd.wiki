@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Configuration Spotify]]
 - [[Utilisation]]
+- [[Architecture]]
 - [[Sécurité|Sécurité]]
 - [[Dépannage]]
 - [[Compilation]]
