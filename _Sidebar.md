@@ -5,6 +5,7 @@
 - [[Configuration Spotify]]
 - [[Utilisation]]
 - [[Architecture]]
+- [[Protection DNS]]
 - [[Sécurité|Sécurité]]
 - [[Dépannage]]
 - [[Compilation]]
